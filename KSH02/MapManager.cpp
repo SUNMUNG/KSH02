@@ -88,10 +88,10 @@ void MapManager::PrintMap(Player* player, Enemy* enemy1, Enemy* enemy2)
 				printf("¡ß ");
 			}
 			else if (Map[i][j] == static_cast<int>(MTileState::Player)) {
-				printf("P  ");
+				printf("P ");
 			}
 			else if (Map[i][j] == static_cast<int>(MTileState::Enemy)) {
-				printf("E  ");
+				printf("E ");
 			}
 			else {
 				printf("Error ");
